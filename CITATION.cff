@@ -5,6 +5,7 @@ title: "Who Said No? Synthetic cases and episode indicators"
 authors:
   - family-names: Youssef
     given-names: Marawan Maher
+    orcid: "https://orcid.org/0009-0003-6830-940X"
 date-released: 2026-12-23
 repository-code: "https://github.com/marawanmaher/research"
 preferred-citation:
@@ -13,5 +14,6 @@ preferred-citation:
   authors:
     - family-names: Youssef
       given-names: Marawan Maher
+      orcid: "https://orcid.org/0009-0003-6830-940X"
   year: 2026
   url: "https://marawanmaher.github.io/research/who-said-no/"

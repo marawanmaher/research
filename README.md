@@ -1,6 +1,6 @@
 # Marawan Maher Youssef · Research
 
-I study the decisions language models make when they can request tools. [Research page](https://marawanmaher.github.io/research/) · [GitHub profile](https://github.com/marawanmaher)
+I study the decisions language models make when they can request tools. [ORCID](https://orcid.org/0009-0003-6830-940X) · [Research page](https://marawanmaher.github.io/research/) · [GitHub profile](https://github.com/marawanmaher)
 
 ## [Who Said No? Separating Model Abstention from Gateway Enforcement](studies/who-said-no/)
 
