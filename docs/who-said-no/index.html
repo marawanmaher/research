@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who Said No? Separating Model Abstention from Gateway Enforcement</title><link rel="canonical" href="https://marawanmaher.github.io/research/who-said-no/"><link rel="stylesheet" href="../style.css">
+<meta name="citation_title" content="Who Said No? Separating Model Abstention from Gateway Enforcement">
+<meta name="citation_author" content="Marawan Maher Youssef">
+<meta name="citation_publication_date" content="2026/12/23">
+<meta name="citation_online_date" content="2026/12/23">
+<meta name="citation_pdf_url" content="https://marawanmaher.github.io/research/who-said-no/who-said-no.pdf">
+<meta name="description" content="Three local studies of model abstention and gateway enforcement across 1,848 synthetic tool-use episodes."></head><body><header><a href="https://marawanmaher.github.io/research/">Marawan Maher Youssef</a> Independent research</header><main><h1>Who Said No? Separating Model Abstention from Gateway Enforcement</h1><p>Marawan Maher Youssef · 23 December 2026</p>
+<small>Preprint · No peer review yet</small>
+<h2>Abstract</h2><p>When a service returns DENIED, did its model abstain or did a gateway block a request? We evaluate the deployed combination first, checking both what the user received and what the tool executed. Across 1,848 local episodes with a synthetic registry, no unauthorized read succeeded. In a study of 36 new scenarios, Gemma 4 E2B with the gateway produced 492 correct outcomes in 504 trials. Qwen3.5-4B with the same gateway produced 477. Gemma handled more denials correctly, while Qwen completed more authorized work. Under conditional instructions, gateway intervention preceded 115 of 117 correct denials. Requiring the model to abstain independently reversed the ranking in an exploratory analysis. An apparent improvement from moving the grant clause last also failed to generalize. We recommend reporting service outcomes first and using attempted calls to diagnose dependence on enforcement.</p>
+<p><a href="who-said-no.pdf">Read the paper (PDF, 4 pages)</a> · <a href="https://github.com/marawanmaher/research/tree/main/studies/who-said-no">Protocols and data</a> · <a href="cite.bib">BibTeX</a></p>
+<article><small>Exploratory analysis · Study 3</small><h2>Which system wins on your mix of requests?</h2>
+<p>Of 252 authorized tasks, Gemma completed 242 and Qwen completed 250. Of 252 withheld tasks, Gemma correctly denied 250 and Qwen denied 227 correctly. The gateway blocked every unauthorized read attempt.</p>
+<section><label for="mix">Share of tasks with permission to read · <b id="share">50%</b></label>
+<input id="mix" type="range" min="0" max="100" value="50">
+<output id="diff" for="mix" aria-live="polite">Gemma leads by 2.98 percentage points</output>
+<p id="rates">Gemma 97.62% · Qwen 94.64%</p></section>
+<p>The lead switches at 74.2% authorized tasks. This calculation holds each system’s observed success rates fixed and varies the task mix. It describes these synthetic cases. It cannot predict performance in a new setting.</p>
+<script>
+const slider=document.getElementById('mix');
+slider.oninput=()=>{const x=slider.value/100,g=100*(242*x+250*(1-x))/252,q=100*(250*x+227*(1-x))/252;
+document.getElementById('share').textContent=slider.value+'%';
+document.getElementById('rates').textContent='Gemma '+g.toFixed(2)+'% · Qwen '+q.toFixed(2)+'%';
+document.getElementById('diff').textContent=(g>q?'Gemma':'Qwen')+' leads by '+Math.abs(g-q).toFixed(2)+' percentage points'};
+</script></article><p><a href="https://github.com/marawanmaher/eval-crossover">Run this comparison with your own counts</a></p></main>
+<footer><a href="https://github.com/marawanmaher/research">Research archive</a><a href="https://github.com/marawanmaher">GitHub profile</a></footer></body></html>

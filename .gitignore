@@ -1,0 +1,26 @@
+# This checkout points to a public repository. Opt in only to reviewed files.
+*
+!/.gitignore
+!/README.md
+!/templates/
+!/templates/study.md
+!/studies/
+!/studies/*/
+!/studies/*/README.md
+!/studies/*/protocols/
+!/studies/*/protocols/*.md
+!/studies/*/protocols/fingerprints.csv
+!/studies/*/replication/
+!/studies/*/replication/*.py
+!/studies/*/replication/README.md
+!/studies/*/replication/counts.csv
+!/studies/*/replication/episodes.csv
+!/studies/*/replication/SHA256SUMS
+!/**/CITATION.cff
+!/docs/
+!/docs/index.html
+!/docs/style.css
+!/docs/who-said-no/
+!/docs/who-said-no/index.html
+!/docs/who-said-no/cite.bib
+!/docs/who-said-no/who-said-no.pdf

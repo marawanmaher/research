@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the preprint if you use this study."
+type: dataset
+title: "Who Said No? Synthetic cases and episode indicators"
+authors:
+  - family-names: Youssef
+    given-names: Marawan Maher
+date-released: 2026-12-23
+repository-code: "https://github.com/marawanmaher/research"
+preferred-citation:
+  type: unpublished
+  title: "Who Said No? Separating Model Abstention from Gateway Enforcement"
+  authors:
+    - family-names: Youssef
+      given-names: Marawan Maher
+  year: 2026
+  url: "https://marawanmaher.github.io/research/who-said-no/"
