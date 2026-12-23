@@ -37,3 +37,9 @@ python3 -B replication/score.py
 ```
 
 The [cell table](replication/counts.csv) and [episode indicators](replication/episodes.csv) exclude verbatim model outputs. No paper acceptance, peer review or public registration is implied by this record.
+
+## How the task mix affects the ranking
+
+The [interactive comparison](https://marawanmaher.github.io/research/who-said-no/) fixes the observed conditional success rates in study 3. Gemma had eight fewer authorized completions and 23 more correct denials. Weighting the authorized cases by x gives a service margin of (23 − 31x) / 252. It crosses zero at 23/31, about 74.2% authorized requests.
+
+Run `python3 -B sensitivity.py` from this folder for the retrospective analysis of 23 December 2026. The script resamples 36 scenario families as blocks, keeping both systems and every format together. It reports 20,000 bootstrap draws for selected mixtures and penalties. With a balanced mix and zero penalty for blocked calls, the estimated margin was +2.98 percentage points. At 90% authorized it was −1.94 points and the percentile interval included zero. The threshold is descriptive and depends on this panel. The analysis was added after the three studies and is separate from the frozen tests.
