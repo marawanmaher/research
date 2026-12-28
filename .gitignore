@@ -25,3 +25,9 @@
 !/docs/who-said-no/cite.bib
 !/docs/who-said-no/who-said-no.pdf
 !/studies/who-said-no/sensitivity.py
+!/.github/
+!/.github/workflows/
+!/.github/workflows/replication.yml
+!/docs/profile.css
+!/docs/research-profile.pdf
+!/docs/sitemap.xml

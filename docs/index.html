@@ -1,9 +1,108 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Marawan Maher Youssef | Research</title><link rel="canonical" href="https://marawanmaher.github.io/research/"><link rel="stylesheet" href="style.css">
-</head><body><header><a href="https://marawanmaher.github.io/research/">Marawan Maher Youssef</a> Independent research</header><main><h1>Marawan Maher Youssef</h1>
-<p>I study how language models decide when to use tools and how to evaluate the systems that act on their requests. My work uses controlled, local experiments with synthetic records.</p>
-<p><a href="https://orcid.org/0009-0003-6830-940X">ORCID 0009-0003-6830-940X</a> · <a href="https://github.com/marawanmaher">GitHub</a></p><article><small>Preprint · 23 December 2026</small><h2><a href="who-said-no/">Who Said No? Separating Model Abstention from Gateway Enforcement</a></h2>
-<p>Two assistants give the same correct refusal. One never requested the record. The other tried to read it and was stopped. How should we score them?</p>
-<p><a href="who-said-no/">Read the abstract and explore the results</a> · <a href="who-said-no/who-said-no.pdf">PDF</a> · <a href="https://github.com/marawanmaher/research/tree/main/studies/who-said-no">Reproduce the scores</a></p></article>
-<article><small>Community tools</small><h2>Evaluating model decisions</h2><p><a href="https://github.com/marawanmaher/eval-crossover">Eval Crossover</a> shows when a change in the mix of tasks reverses a model ranking.</p><p><a href="https://github.com/marawanmaher/paired-flips">Paired Flips</a> compares two systems on matched examples and counts improvements and regressions.</p></article></main>
-<footer><a href="https://github.com/marawanmaher/research">Research archive</a><a href="https://github.com/marawanmaher">GitHub profile</a></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marawan Maher Youssef | AI evaluation and tool use</title>
+  <meta name="description" content="Independent AI research by Marawan Maher Youssef (Marawan Maher). Experiments on language model tool use, abstention and selective prediction, with code and data.">
+  <link rel="canonical" href="https://marawanmaher.github.io/research/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Marawan Maher Youssef | AI evaluation and tool use">
+  <meta property="og:description" content="When an AI assistant says no, what stopped it? Research, replication data and software for evaluating model decisions.">
+  <meta property="og:url" content="https://marawanmaher.github.io/research/">
+  <link rel="stylesheet" href="profile.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://marawanmaher.github.io/research/",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://marawanmaher.github.io/research/#author",
+      "name": "Marawan Maher Youssef",
+      "givenName": "Marawan Maher",
+      "familyName": "Youssef",
+      "alternateName": "Marawan Maher",
+      "url": "https://marawanmaher.github.io/research/",
+      "sameAs": ["https://orcid.org/0009-0003-6830-940X", "https://github.com/marawanmaher", "https://www.linkedin.com/in/marawanmaher/"],
+      "knowsAbout": ["Language model evaluation", "Tool use", "Selective classification"],
+      "jobTitle": "Head of Engineering & Applied AI Research",
+      "worksFor": {"@type": "Organization", "name": "Turing", "url": "https://www.turing.com/"}
+    }
+  }
+  </script>
+</head>
+<body>
+<header>
+  <span>Independent research</span>
+  <nav aria-label="On this page"><a href="#studies">Studies</a><a href="#software">Software</a><a href="research-profile.pdf">Profile PDF ↓</a></nav>
+</header>
+<main>
+  <section id="author" aria-labelledby="name">
+    <h1 id="name">Marawan Maher Youssef</h1>
+    <div class="intro">
+      <div>
+        <p class="lead">I study when AI systems should act, when they should abstain and how to tell which decision a model made.</p>
+        <p class="links"><a rel="me" href="https://orcid.org/0009-0003-6830-940X">ORCID</a><a rel="me" href="https://github.com/marawanmaher">GitHub</a><a rel="me" href="https://www.linkedin.com/in/marawanmaher/">LinkedIn</a><a href="mailto:marawanmyoussef@gmail.com">Email</a></p>
+      </div>
+      <div class="bio">
+        <p>At <a href="https://www.turing.com/">Turing</a>, I lead engineering and applied AI research on training data and model evaluation.</p>
+        <p>My MSc coursework includes machine vision and large-scale data analysis. The studies here are independent projects.</p>
+      </div>
+    </div>
+  </section>
+  <article id="studies">
+    <div class="eyebrow"><span>Preprint</span>23 December 2026</div>
+    <h2><a href="who-said-no/">Who Said No? Separating Model Abstention from Gateway Enforcement</a></h2>
+    <div class="study">
+      <div>
+        <p>Two assistants say they cannot open a record. One never asks for it. The other tries, and a permission check stops the request. A correct refusal alone cannot tell us which happened.</p>
+        <p>Across 1,848 synthetic episodes, the gateway prevented every unauthorised read. In the final study, the route to a correct refusal varied sharply across instruction formats.</p>
+      </div>
+      <figure>
+        <figcaption>Correct denials preceded by a block</figcaption>
+        <div class="chart-label">Conditional instructions <b>115 / 117</b></div>
+        <div class="track"><span style="width:98.2906%"></span></div>
+        <div class="chart-label">Other formats <b>0 / 360</b></div>
+        <div class="track"></div>
+        <small>Study 3 · Both models combined</small>
+      </figure>
+    </div>
+    <p class="links"><a href="who-said-no/who-said-no.pdf">Paper PDF</a><a href="who-said-no/">Abstract &amp; results</a><a href="https://github.com/marawanmaher/research/tree/main/studies/who-said-no/replication">Code &amp; data</a><a href="who-said-no/cite.bib">BibTeX</a></p>
+  </article>
+  <article>
+    <div class="eyebrow"><span>Software experiment</span>28 December 2026</div>
+    <h2><a href="https://marawanmaher.github.io/selective-shift/">Selective Shift</a></h2>
+    <div class="study">
+      <div>
+        <p>How stable is a classifier that answers roughly the same share of questions after its inputs change?</p>
+        <p>A classifier trained on original and shifted digits saw the same 1,797 test images twice. Moving each digit two pixels right changed the total number of answers by four. It changed <em>which</em> digits received an answer in 126 cases.</p>
+      </div>
+      <figure>
+        <figcaption>After a two-pixel shift</figcaption>
+        <dl>
+          <div><dt>Answers lost</dt><dd>61</dd></div>
+          <div><dt>Answers gained</dt><dd>65</dd></div>
+          <div><dt>Net change</dt><dd>+4</dd></div>
+        </dl>
+        <small>Augmented training · Held-out writers</small>
+      </figure>
+    </div>
+    <p class="links"><a href="https://marawanmaher.github.io/selective-shift/">Interactive experiment</a><a href="https://github.com/marawanmaher/selective-shift">Python &amp; protocol</a><a href="https://marawanmaher.github.io/selective-shift/results.csv">Results CSV</a></p>
+  </article>
+  <section id="software">
+    <h2>Evaluation tools</h2>
+    <div class="tools">
+      <div><h3><a href="https://github.com/marawanmaher/paired-flips">Paired Flips ↗</a></h3>
+        <p>Count gains and regressions on matched cases and run an exact McNemar test for independent pairs.</p></div>
+      <div><h3><a href="https://github.com/marawanmaher/eval-crossover">Eval Crossover ↗</a></h3>
+        <p>Find the task mix at which two systems tie. Explore how changing the share of authorised requests reverses a ranking.</p></div>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>I welcome independent replications, especially with different models and tool policies.</p>
+  <div class="links"><a href="mailto:marawanmyoussef@gmail.com">marawanmyoussef@gmail.com</a><a href="https://orcid.org/0009-0003-6830-940X">ORCID 0009-0003-6830-940X</a></div>
+</footer>
+</body>
+</html>
