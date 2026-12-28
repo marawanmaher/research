@@ -25,7 +25,7 @@ The [replication workflow](https://github.com/marawanmaher/research/actions/work
 
 ## [Selective Shift](https://github.com/marawanmaher/selective-shift)
 
-**Software experiment · December 2026** · [Interactive report](https://marawanmaher.github.io/selective-shift/) · [Versioned results](https://github.com/marawanmaher/selective-shift/releases/tag/v1.0.0)
+**Software experiment · December 2026** · [Interactive report](https://marawanmaher.github.io/selective-shift/) · [Versioned results](https://github.com/marawanmaher/selective-shift/releases/tag/v1.0.1)
 
 After a two-pixel shift, a classifier trained with translation augmentation answered four more digits overall. On the same 1,797 digits, 61 answers became deferrals and 65 deferrals became answers. The experiment follows those individual changes across nine offsets and five coverage targets.
 
