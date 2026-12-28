@@ -1,6 +1,6 @@
 # Marawan Maher Youssef · Research
 
-I study how to evaluate AI systems that can act or abstain. [ORCID](https://orcid.org/0009-0003-6830-940X) · [Research page](https://marawanmaher.github.io/research/) · [Research profile (PDF)](docs/research-profile.pdf) · [GitHub profile](https://github.com/marawanmaher)
+My research interests are model bias and scientific reasoning. My current work measures how AI systems act or abstain. [ORCID](https://orcid.org/0009-0003-6830-940X) · [Research page](https://marawanmaher.github.io/research/) · [Research profile (PDF)](docs/research-profile.pdf) · [GitHub profile](https://github.com/marawanmaher)
 
 ## [Who Said No? Separating Model Abstention from Gateway Enforcement](studies/who-said-no/)
 
